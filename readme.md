@@ -1,6 +1,6 @@
 # Post-Distillation Neural Network Compression for Superconducting Critical-Temperature Prediction
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/Ashrita123-Patel/<REPO-NAME>/blob/main/notebooks/Superconductivity_Compression_Project.ipynb](https://colab.research.google.com/drive/1mt9FcsYgBDYDX7RI2jNtqZKncBo1oXwk#scrollTo=edd6ce44))
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1mt9FcsYgBDYDX7RI2jNtqZKncBo1oXwk#scrollTo=edd6ce44)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-UCI%20ID%20464-green.svg)](https://archive.ics.uci.edu/dataset/464/superconductivty+data)
