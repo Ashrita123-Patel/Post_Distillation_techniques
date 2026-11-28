@@ -7,7 +7,7 @@
 
 A comparative study of post-distillation low-rank compression techniques—**Truncated SVD**, **Activation-Aware PCA**, **Block Low-Rank (BLR)**, and **Tucker Decomposition**—alongside a proposed **Sensitivity-Guided Adaptive Rank Selection (SGARS)** framework on the UCI Superconductivity tabular regression benchmark.
 
-📄 **[Read the Full Project Report (PDF)]([docs/Post_Distillation_Techniques_Report.pdf](https://github.com/Ashrita123-Patel/Post_Distillation_techniques/blob/main/Post%20Distillation%20Techniques%20Report.pdf))** &nbsp;|&nbsp; 🖼️ **[View the A1 Research Poster (PDF)](docs/SGARS_A1_Research_Poster.pdf)**
+📄 **[Read the Full Project Report (PDF)]([docs/Post_Distillation_Techniques_Report.pdf](https://github.com/Ashrita123-Patel/Post_Distillation_techniques/blob/main/Post%20Distillation%20Techniques%20Report.pdf))** &nbsp;|&nbsp; 🖼️ **[View the A1 Research Poster (PDF)]([docs/SGARS_A1_Research_Poster.pdf](https://github.com/Ashrita123-Patel/Post_Distillation_techniques/blob/main/SGARS_A1_Research_Poster.pdf))**
 
 ---
 
@@ -34,14 +34,6 @@ Using 81 physicochemical descriptors from the **UCI Superconductivity dataset** 
 ```text
 .
 ├── README.md
-├── notebooks/
-│   └── Superconductivity_Compression_Project.ipynb   # Full reproducible Colab/Jupyter pipeline
-├── docs/
-│   ├── Post_Distillation_Techniques_Report.pdf       # Full technical report
-│   └── SGARS_A1_Research_Poster.pdf                  # Visual A1 research poster
-├── assets/                                           # Exported figures for README preview
-│   ├── sgars_pipeline.png
-│   ├── rmse_vs_macs.png
-│   └── cpu_latency.png
-└── data/
-    └── dataset.txt                                   # UCI Superconductivity dataset reference
+├── post_distillation_compression_project.ipynb   # Full reproducible Colab/Jupyter pipeline
+├── Post_Distillation_Techniques_Report.pdf       # Full technical report
+│── SGARS_A1_Research_Poster.pdf                  # Visual A1 research poster
